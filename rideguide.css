@@ -102,6 +102,25 @@ dt {
 dd {
     margin-bottom: 1em;
 }
+.bikeimage {
+    width: 50%;
+    max-width: 600px;
+    height: auto;
+}
+#choosinghero {
+    height: 300px;
+    background-image: url(choosinghero.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#partshero {
+    height: 300px;
+    background-image: url(partshero.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
 footer {
     font-size: 75%;
     font-style: italic;
